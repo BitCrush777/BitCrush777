@@ -6,7 +6,7 @@
 -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1120,45:0E7490,100:22C55E&text=Sai%20Darshan%20K&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Android%20%C2%B7%20Full-Stack%20%C2%B7%20AI%20%2B%20Automation&descAlignY=58&descSize=18&animation=fadeIn" alt="Sai Darshan K" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1120,45:0E7490,100:22C55E&text=Sai%20Darshan%20K&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20%C2%B7%20AI%20%2B%20Automation%20%C2%B7%20Android&descAlignY=58&descSize=18&animation=fadeIn" alt="Sai Darshan K" />
 </p>
 
 <p align="center">
@@ -52,38 +52,38 @@
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BitCrush777&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8" alt="Top languages" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BitCrush777&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8&hide=batchfile" alt="Top languages" />
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BitCrush777&theme=github_dark" alt="Profile summary" />
 </p>
 
 ## `$ git log --featured`
 
 <p align="center">
-  <sub>Pinned builds — Android, AI, and 3D web.</sub>
+  <sub>Pinned builds — AI systems, Full-Stack, and 3D web.</sub>
 </p>
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/BitCrush777/GravityCalc">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=GravityCalc&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="GravityCalc" />
+      <a href="https://github.com/BitCrush777/SIH-2026">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=SIH-2026&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="SIH-2026" />
       </a>
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/BitCrush777/offroad-car-3d-game">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=offroad-car-3d-game&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="Low Range: Offroad 4x4" />
-      </a>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <a href="https://github.com/BitCrush777/CityPulse-AI-OS">
         <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=CityPulse-AI-OS&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="CityPulse AI OS" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <a href="https://github.com/BitCrush777/Jarvis-Ai-Assistant">
         <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=Jarvis-Ai-Assistant&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="Jarvis AI Assistant" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/BitCrush777/offroad-car-3d-game">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=offroad-car-3d-game&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="Low Range: Offroad 4x4" />
       </a>
     </td>
   </tr>
@@ -93,10 +93,9 @@
 
 | Project | What it is |
 | :--- | :--- |
-| [**SIH-2026**](https://github.com/BitCrush777/SIH-2026) | e-Maanak — sovereign legal-metrology verification (Smart India Hackathon) |
-| [**VapeAR**](https://github.com/BitCrush777/VapeAR) | AI-powered AR experience with real-time hand and face tracking |
 | [**KitchenGuard**](https://github.com/BitCrush777/KitchenGuard) | Voice-native food-safety inspection with persistent spatial memory |
 | [**BuildTwin**](https://github.com/BitCrush777/buildtwin) | Software-change simulation and autonomous remediation |
+| [**GravityCalc**](https://github.com/BitCrush777/GravityCalc) | Glassmorphism Android calculator built with Kotlin & Jetpack Compose |
 | [**e-cell-startup-idea**](https://github.com/BitCrush777/e-cell-startup-idea) | Startup-idea platform built for E-Cell |
 
 ## `$ ./contributions --arcade`
