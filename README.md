@@ -19,31 +19,19 @@
   <a href="mailto:saidarshan7070@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/BitCrush777"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://offroad-car-3d-game.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
-  <img src="https://img.shields.io/badge/Open_to-Internships-22D3EE?style=for-the-badge" alt="Open to internships" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BitCrush777/BitCrush777/main/assets/status.svg" width="280" alt="Open to internships" />
 </p>
 
 <br />
 
 ## `$ whoami`
 
-```console
-sai@github ~ $ whoami
-Sai Darshan K · BCA student · Tamil Nadu, India
-
-sai@github ~ $ cat stack.txt
-Languages  Kotlin · Java · TypeScript · JavaScript · Python
-Mobile     Jetpack Compose · Android SDK
-Web        React · Next.js · Node.js · Express · Tailwind CSS
-Data       MongoDB · Firebase · REST APIs
-AI & Auto  LLMs · AI agents · n8n workflows
-Design     Figma · Blender · glassmorphism UI
-
-sai@github ~ $ ./status.sh
-[+] Building GravityCalc — a glassmorphism Android calculator
-[+] Shipping AI agents and n8n automations
-[+] Turning startup ideas into working products
-[+] Open to internships, freelance and collabs
-```
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/BitCrush777/BitCrush777/main/assets/terminal.svg" alt="Animated terminal booting Sai Darshan's developer profile: Android, web, AI and build-ship-repeat" />
+</p>
 
 ## `$ ls ./tech`
 
@@ -111,13 +99,25 @@ sai@github ~ $ ./status.sh
 | [**BuildTwin**](https://github.com/BitCrush777/buildtwin) | Software-change simulation and autonomous remediation |
 | [**e-cell-startup-idea**](https://github.com/BitCrush777/e-cell-startup-idea) | Startup-idea platform built for E-Cell |
 
-## `$ ./contributions --snake`
+## `$ ./contributions --arcade`
+
+<p align="center"><sub><code>snake.exe</code></sub></p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BitCrush777/BitCrush777/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BitCrush777/BitCrush777/output/github-contribution-grid-snake.svg" />
     <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/BitCrush777/BitCrush777/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center"><sub><code>pacman.exe</code></sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BitCrush777/BitCrush777/main/assets/pacman-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BitCrush777/BitCrush777/main/assets/pacman.svg" />
+    <img width="100%" alt="Animated Pac-Man game playing across my contribution graph" src="https://raw.githubusercontent.com/BitCrush777/BitCrush777/main/assets/pacman-dark.svg" />
   </picture>
 </p>
 
