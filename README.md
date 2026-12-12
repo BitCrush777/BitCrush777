@@ -1,78 +1,139 @@
+<!--
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  Sai Darshan K · @BitCrush777                                ║
+  ║  Build. Automate. Ship.                                      ║
+  ╚══════════════════════════════════════════════════════════════╝
+-->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0ea5e9,100:6366f1&text=Sai%20Darshan&fontColor=ffffff&fontSize=45&animation=fadeIn&fontAlignY=38&desc=Android%20Developer%20|%20AI%20Builder%20|%20Full%20Stack%20Developer&descAlignY=60"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1120,45:0E7490,100:22C55E&text=Sai%20Darshan%20K&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=Android%20%C2%B7%20Full-Stack%20%C2%B7%20AI%20%2B%20Automation&descAlignY=58&descSize=18&animation=fadeIn" alt="Sai Darshan K" />
 </p>
 
-<h2 align="center">
-👋 Welcome to my GitHub Profile
-</h2>
-
 <p align="center">
-Building Android Apps • AI Solutions • Modern Web Experiences
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1200&color=00C2FF&center=true&vCenter=true&width=800&lines=Android+Developer;Full+Stack+Web+Developer;AI+Builder;AI+Agent+Developer;n8n+Automation+Developer;Always+Learning+New+Things" alt="Typing SVG" />
-</p>
-<p align="center">
-  <a href="mailto:saidarshan7070@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
   <a href="https://github.com/BitCrush777">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&lines=%24+whoami;Android+%2B+Jetpack+Compose+Developer;Full-Stack+Web+Engineer;AI+Agent+%26+n8n+Automation;Always+building+something+real" alt="Typing SVG" />
   </a>
 </p>
 
-## 🌟 About Me
-- 🎓 BCA Student
-- 📱 Building Android apps with Kotlin and Jetpack Compose
-- 🌐 Creating modern websites and web apps
-- 🤖 Exploring AI chatbots and AI agents
-- ⚡ Working on n8n automations
-- 🚀 Love building startup ideas into real products
-
-## 🛠️ Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,python,javascript,typescript,react,nextjs,nodejs,express,mongodb,firebase,html,css,tailwind,git,github,vscode,figma,androidstudio,blender&perline=10" />
+  <a href="mailto:saidarshan7070@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/BitCrush777"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://offroad-car-3d-game.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+  <img src="https://img.shields.io/badge/Open_to-Internships-22D3EE?style=for-the-badge" alt="Open to internships" />
 </p>
 
-## 🚀 Featured Projects
+<br />
 
-### 📱 GravityCalc
+## `$ whoami`
 
-Modern Glassmorphism Calculator built with Kotlin & Jetpack Compose.
+```console
+sai@github ~ $ whoami
+Sai Darshan K · BCA student · Tamil Nadu, India
 
-**Tech Stack**
+sai@github ~ $ cat stack.txt
+Languages  Kotlin · Java · TypeScript · JavaScript · Python
+Mobile     Jetpack Compose · Android SDK
+Web        React · Next.js · Node.js · Express · Tailwind CSS
+Data       MongoDB · Firebase · REST APIs
+AI & Auto  LLMs · AI agents · n8n workflows
+Design     Figma · Blender · glassmorphism UI
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=android&logoColor=white)
+sai@github ~ $ ./status.sh
+[+] Building GravityCalc — a glassmorphism Android calculator
+[+] Shipping AI agents and n8n automations
+[+] Turning startup ideas into working products
+[+] Open to internships, freelance and collabs
+```
 
-🔗 Repository: https://github.com/BitCrush777/GravityCalc
-
----
-
-### 🤖 CityPulse AI OS
-
-AI-powered Smart City platform.
-
-**Tech Stack**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-
-🔗 Repository: https://github.com/BitCrush777/CityPulse-AI-OS
-
-## 🐍 Contribution Snake
+## `$ ls ./tech`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/BitCrush777/BitCrush777/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,python,typescript,javascript,react,nextjs,nodejs,express,mongodb,firebase,tailwind,html,css,androidstudio,git,github,vscode,figma,blender&theme=dark&perline=10" alt="Tech stack" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/AI_Agents-111827?style=flat-square&logo=openai&logoColor=white" alt="AI agents" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
 </p>
 
+## `$ curl github/stats`
 
-## 🔥 GitHub Streak
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=BitCrush777&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9" alt="GitHub stats" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=BitCrush777&hide_border=true&background=0D1117&ring=22D3EE&fire=22C55E&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=6B7280" alt="GitHub streak" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=BitCrush777&theme=github-dark)
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BitCrush777&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8" alt="Top languages" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BitCrush777&theme=github_dark" alt="Profile summary" />
+</p>
 
-## 📫 Connect With Me
-- Email :saidarshan7070@gmail.com
+## `$ git log --featured`
+
+<p align="center">
+  <sub>Pinned builds — Android, AI, and 3D web.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/BitCrush777/GravityCalc">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=GravityCalc&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="GravityCalc" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/BitCrush777/offroad-car-3d-game">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=offroad-car-3d-game&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="Low Range: Offroad 4x4" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/BitCrush777/CityPulse-AI-OS">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=CityPulse-AI-OS&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="CityPulse AI OS" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/BitCrush777/Jarvis-Ai-Assistant">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=BitCrush777&repo=Jarvis-Ai-Assistant&bg_color=0D1117&title_color=22D3EE&icon_color=22C55E&text_color=C9D1D9&border_color=1F2937" alt="Jarvis AI Assistant" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+## `$ ls ~/more-builds`
+
+| Project | What it is |
+| :--- | :--- |
+| [**SIH-2026**](https://github.com/BitCrush777/SIH-2026) | e-Maanak — sovereign legal-metrology verification (Smart India Hackathon) |
+| [**VapeAR**](https://github.com/BitCrush777/VapeAR) | AI-powered AR experience with real-time hand and face tracking |
+| [**KitchenGuard**](https://github.com/BitCrush777/KitchenGuard) | Voice-native food-safety inspection with persistent spatial memory |
+| [**BuildTwin**](https://github.com/BitCrush777/buildtwin) | Software-change simulation and autonomous remediation |
+| [**e-cell-startup-idea**](https://github.com/BitCrush777/e-cell-startup-idea) | Startup-idea platform built for E-Cell |
+
+## `$ ./contributions --snake`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BitCrush777/BitCrush777/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BitCrush777/BitCrush777/output/github-contribution-grid-snake.svg" />
+    <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/BitCrush777/BitCrush777/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+## `$ ping sai`
+
+<p align="center">
+  <a href="mailto:saidarshan7070@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/BitCrush777"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/BitCrush777?tab=repositories"><img src="https://img.shields.io/badge/Repositories-22D3EE?style=flat-square&logo=git&logoColor=white" alt="Repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=BitCrush777&label=PROFILE+VIEWS&color=22C55E&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
+  <code>Build it. Automate it. Ship it.</code>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0B1120,55:0E7490,100:22C55E" alt="Footer" />
+</p>
